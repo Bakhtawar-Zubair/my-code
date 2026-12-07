@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Print My Name</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #f4f6f8;
+      color: #222;
+    }
+    h1 { font-size: 48px; text-align: center; }
+    button {
+      padding: 12px 24px;
+      border: 0;
+      border-radius: 8px;
+      background: #1769e0;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    @media print {
+      body { background: white; }
+      button { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Bakhtawar Zubair</h1>
+  <button onclick="window.print()">Print Name</button>
+</body>
+</html>
